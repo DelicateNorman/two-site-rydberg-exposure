@@ -1,0 +1,5 @@
+matrix exponential 2.9359913866999645 max derivative/residual difference 5.862057585635825e-16 cost difference 1.687538997430238e-14
+matrix exponential 2.6525959966640937 max derivative/residual difference 4.718447854656915e-16 cost difference 4.440892098500626e-16
+matrix exponential 2.029611598457204 max derivative/residual difference 1.942890293094024e-16 cost difference 0.0
+matrix exponential 1.2543983169622226 max derivative/residual difference 2.220446049250313e-15 cost difference 2.6645352591003757e-15
+independent Darboux lower [2.48005409946272107982262413994335006 +/- 4.38e-36] upper [2.48010461193711607563274191351676887 +/- 5.07e-36]

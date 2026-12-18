@@ -1,0 +1,12 @@
+PASS example 256 frames; cap 2.936
+correction <= [6.6815936552736993324207977461376972701069270542e-14 +/- 1.41e-61] Lipschitz <= [8.5843209589049098053215972352911328515827512873e-8 +/- 7.33e-55]
+phase real [-0.9999999999999999999999999999991809873851114 +/- 8.48e-44] center exposure [2.9359913866999477573607110973019603932056170 +/- 3.81e-44] error <= [1.5735035978260285315429687500000000000000000000e-10 +/- 8.01e-58]
+first minus last relative phase [0.026735800570745770000000000000000000000000000000 +/- 4.52e-49] before correction
+reject strict upper bound not established
+reject shift no contraction into the phase box
+reject radius no contraction into the phase box
+reject wrong branch wrong phase branch
+reject repeat nine distinct offsets
+reject bool nine distinct offsets
+reject small no contraction into the phase box
+reject bad float decimal string
